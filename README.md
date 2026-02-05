@@ -14,6 +14,7 @@ Luna Shop is a modern, feature-rich e-commerce platform built with Laravel. It p
 - **Order Management**: Full order processing workflow with detailed tracking
 - **User Authentication**: Secure user registration, login, and profile management
 - **Category System**: Hierarchical product categorization with attributes
+-  **Roles and privileges**: Admin access to each designed staff members for a certain endpoint (Products, users, orders)
 
 ### 🎯 Advanced Features
 - **Product Variations**: Handle different product sizes, colors, and other attributes
